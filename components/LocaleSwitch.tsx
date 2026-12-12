@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname, useRouter } from "next/navigation";
+import { BASE_PATH } from "@/lib/site";
 
 const LOCALES = [
   { code: "vi", label: "VI" },
@@ -35,7 +36,7 @@ export function LocaleSwitch({ current, label, tone = "light" }: { current: stri
         return (
           <a
             key={code}
-            href={hrefFor(code)}
+            href={BASE_PATH + hrefFor(code)}
             hrefLang={code}
             lang={code}
             onClick={go(code)}

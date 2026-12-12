@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/site";
 
 type Props = {
   src: string;
@@ -16,7 +17,7 @@ export function PhoneMockup({ src, alt, className = "", priority = false, sizes 
     >
       <div className="relative overflow-hidden rounded-[2.05rem] bg-white">
         <Image
-          src={src}
+          src={asset(src)}
           alt={alt}
           width={294}
           height={640}

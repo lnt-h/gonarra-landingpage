@@ -1,14 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useReducedMotion } from "motion/react";
 
 export function TypingPrompt({ text }: { text: string }) {
-  const reduce = useReducedMotion();
-  const [count, setCount] = useState(0);
+  // Start fully typed so server HTML and no-JS visitors see the whole prompt.
+  const [count, setCount] = useState(text.length);
 
   useEffect(() => {
-    if (reduce) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let i = 0;
     let timer: ReturnType<typeof setTimeout>;
     const tick = () => {
@@ -23,14 +22,13 @@ export function TypingPrompt({ text }: { text: string }) {
     };
     timer = setTimeout(tick, 900);
     return () => clearTimeout(timer);
-  }, [text, reduce]);
+  }, [text]);
 
-  const shown = reduce ? text : text.slice(0, count);
   return (
     <span>
       <span className="sr-only">{text}</span>
       <span aria-hidden="true">
-        {shown}
+        {text.slice(0, count)}
         <span className="ml-0.5 inline-block h-[1.05em] w-[2px] translate-y-[3px] animate-blink bg-violet" />
       </span>
     </span>

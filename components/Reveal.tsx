@@ -1,7 +1,4 @@
-"use client";
-
-import { motion, useReducedMotion } from "motion/react";
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 type Props = {
   children: ReactNode;
@@ -11,22 +8,16 @@ type Props = {
   as?: "div" | "li" | "section";
 };
 
-export function Reveal({ children, className, delay = 0, y = 24, as = "div" }: Props) {
-  const reduce = useReducedMotion();
-  const Comp = motion[as];
-  if (reduce) {
-    const Plain = as;
-    return <Plain className={className}>{children}</Plain>;
-  }
+/**
+ * Fade-up on scroll using CSS scroll-driven animations (see `.reveal` in globals.css).
+ * Content is visible by default: browsers without `animation-timeline` support,
+ * reduced-motion users and no-JS visitors simply see it without the effect.
+ */
+export function Reveal({ children, className = "", delay = 0, y = 24, as: Tag = "div" }: Props) {
+  const style = { "--reveal-y": `${y}px`, "--reveal-delay": `${Math.round(delay * 100)}%` } as CSSProperties;
   return (
-    <Comp
-      className={className}
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -80px 0px" }}
-      transition={{ duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
-    >
+    <Tag className={`reveal ${className}`} style={style}>
       {children}
-    </Comp>
+    </Tag>
   );
 }

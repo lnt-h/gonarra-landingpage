@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 import { LogoMark } from "../Logo";
 import { Reveal } from "../Reveal";
+import { asset } from "@/lib/site";
 import { StoreBadges } from "../StoreBadges";
 import { WaitlistForm } from "../WaitlistForm";
 
@@ -10,7 +11,7 @@ export function FinalCta({ dict, lang }: { dict: Dictionary; lang: string }) {
   return (
     <section className="px-3 py-3 sm:px-5 sm:py-5">
       <div className="relative isolate overflow-hidden rounded-[2rem] px-5 py-24 text-center sm:rounded-[2.5rem] sm:py-32">
-        <Image src="/images/da-nang.jpg" alt="" fill sizes="100vw" className="-z-20 object-cover" />
+        <Image src={asset("/images/da-nang.jpg")} alt="" fill sizes="100vw" className="-z-20 object-cover" />
         <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-b from-navy/85 via-navy/75 to-navy/95" />
 
         <Reveal className="mx-auto max-w-2xl">

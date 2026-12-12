@@ -2,6 +2,7 @@ import Image from "next/image";
 import { BedDouble, ExternalLink, Languages, Lock, RefreshCw, Save, UserRound, WifiOff, type LucideIcon } from "lucide-react";
 import type { Dictionary } from "@/app/[lang]/dictionaries";
 import { Reveal } from "../Reveal";
+import { asset } from "@/lib/site";
 import { SectionHeading } from "../SectionHeading";
 
 const ICONS: Record<string, LucideIcon> = { lock: Lock, refresh: RefreshCw, user: UserRound, languages: Languages };
@@ -52,7 +53,7 @@ export function Bento({ dict }: { dict: Dictionary["bento"] }) {
             <p className="mt-2 leading-relaxed text-muted">{dict.save.body}</p>
             <div className="relative -mb-7 mt-6 h-36 overflow-hidden">
               <Image
-                src="/screens/trips.png"
+                src={asset("/screens/trips.png")}
                 alt=""
                 width={294}
                 height={640}

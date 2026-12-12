@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Gonarra</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=vi/">
+<script>
+  (function () {
+    var m = document.cookie.match(/(?:^|; )NEXT_LOCALE=(vi|en)/);
+    var lang = m ? m[1] : ((navigator.languages || [navigator.language || ""]).map(function (l) { return l.toLowerCase().slice(0, 2); }).filter(function (l) { return l === "vi" || l === "en"; })[0] || "vi");
+    location.replace(lang + "/" + location.hash);
+  })();
+</script>
+</head>
+<body><a href="vi/">Tiếng Việt</a> · <a href="en/">English</a></body>
+</html>

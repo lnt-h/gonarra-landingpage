@@ -33,23 +33,23 @@ export async function generateMetadata(): Promise<Metadata> {
     description: dict.meta.description,
     applicationName: "Gonarra",
     alternates: {
-      canonical: `/${locale}`,
-      languages: { vi: "/vi", en: "/en", "x-default": "/vi" },
+      canonical: `${SITE_URL}/${locale}/`,
+      languages: { vi: `${SITE_URL}/vi/`, en: `${SITE_URL}/en/`, "x-default": `${SITE_URL}/` },
     },
     openGraph: {
       type: "website",
       siteName: "Gonarra",
       title: dict.meta.title,
       description: dict.meta.description,
-      url: `/${locale}`,
+      url: `${SITE_URL}/${locale}/`,
       locale: locale === "vi" ? "vi_VN" : "en_US",
-      images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: dict.meta.ogAlt }],
+      images: [{ url: `${SITE_URL}/images/og.jpg`, width: 1200, height: 630, alt: dict.meta.ogAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: dict.meta.title,
       description: dict.meta.description,
-      images: ["/images/og.jpg"],
+      images: [`${SITE_URL}/images/og.jpg`],
     },
   };
 }
