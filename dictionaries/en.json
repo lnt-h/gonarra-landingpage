@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "title": "Gonarra · AI trip planner and local guide for Đà Nẵng",
+    "description": "Plan a one-to-three-day Đà Nẵng and Hội An trip on a timeline and a map, check opening hours before you go, and ask a local guide that always shows its sources. In Vietnamese and English.",
+    "ogAlt": "Gonarra: explore, plan and experience Đà Nẵng"
+  },
+  "nav": {
+    "features": "Features",
+    "how": "How it works",
+    "trust": "Trust",
+    "faq": "FAQ",
+    "cta": "Join the waitlist",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "home": "Gonarra home",
+    "language": "Language"
+  },
+  "hero": {
+    "pill": "Đà Nẵng & Hội An · Beta",
+    "titleA": "Plan less.",
+    "titleB": "See more of Đà Nẵng.",
+    "subtitle": "Gonarra turns what you like into a day-by-day plan with times, travel legs and a map, then checks it before you go. Every place and every answer shows its source.",
+    "promptLabel": "Describe your trip",
+    "prompt": "2 days in Đà Nẵng, love street food and beaches, relaxed pace",
+    "chipPlanning": "Planning your trip…",
+    "chipPlanningSub": "Choosing source-checked places",
+    "chipHealth": "Plan Health",
+    "chipHealthSub": "2 things worth checking",
+    "chipSource": "1 source · OpenStreetMap",
+    "micro": ["Vietnamese & English", "No account needed to explore", "iOS & Android"],
+    "shots": {
+      "left": "/screens/pr-day2.png",
+      "leftAlt": "A two-day Đà Nẵng plan on a map with numbered stops",
+      "center": "/screens/home-en.png",
+      "centerAlt": "Gonarra home screen with the trip planner card",
+      "right": "/screens/guide.png",
+      "rightAlt": "The Guide screen with suggested questions about Đà Nẵng"
+    }
+  },
+  "waitlist": {
+    "label": "Email address",
+    "placeholder": "you@email.com",
+    "button": "Join the waitlist",
+    "sending": "Joining…",
+    "success": "You're on the list.",
+    "successSub": "We'll email you once when Gonarra opens on the App Store and Google Play.",
+    "invalid": "Enter a valid email address.",
+    "error": "Something went wrong. Try again in a moment.",
+    "note": "One email at launch. No spam.",
+    "comingSoon": "Coming soon",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "trust": {
+    "eyebrow": "Built on open, cited sources",
+    "sources": ["OpenStreetMap", "Wikipedia", "Wikivoyage", "Wikidata", "Wikimedia Commons"]
+  },
+  "features": {
+    "eyebrow": "What you can do",
+    "title": "One app from idea to the day itself.",
+    "subtitle": "Explore, plan, check and go, with a local guide in your pocket the whole way.",
+    "items": [
+      {
+        "id": "planner",
+        "tone": "violet",
+        "pill": "AI trip planner",
+        "title": "Your trip,",
+        "titleAccent": "in under a minute.",
+        "body": "Pick your dates, pace and interests in four short steps, or just describe the trip in your own words. Gonarra picks from source-checked places only.",
+        "points": ["Relaxed, Balanced or Packed pace", "Up to 10 must-see places", "One to three days"],
+        "image": "/screens/gen-1.png",
+        "imageAlt": "Gonarra planning a trip: understanding the request, choosing places, measuring travel times",
+        "badge": "Measuring travel times"
+      },
+      {
+        "id": "proposal",
+        "tone": "teal",
+        "pill": "Timeline + map",
+        "title": "A plan you can",
+        "titleAccent": "actually follow.",
+        "body": "See each day as a timeline and on a map, with real travel legs between stops and a short note on why each place made the cut.",
+        "points": ["Day-coloured pins on the map", "Travel time and distance for every leg", "\"Why this stop\" for every place"],
+        "image": "/screens/pr-top.png",
+        "imageAlt": "A proposal timeline with times, travel legs and stop notes",
+        "badge": "≈ 17 min · 6.9 km"
+      },
+      {
+        "id": "health",
+        "tone": "sun",
+        "pill": "Plan Health",
+        "title": "Catch problems",
+        "titleAccent": "before you go.",
+        "body": "Gonarra checks opening hours, closures, lunar holidays like Tết and long travel legs, and tells you what's worth a second look. Code does the checking, not AI.",
+        "points": ["Good, Warning or Blocked at a glance", "Jump straight to the stop to fix it", "Rechecked after every change"],
+        "image": "/screens/pr-health2.png",
+        "imageAlt": "Plan Health showing hours that may be out of date and a seasonal notice",
+        "badge": "Hours may be out of date"
+      },
+      {
+        "id": "guide",
+        "tone": "sky",
+        "pill": "Ask the Guide",
+        "title": "A local guide",
+        "titleAccent": "that shows its sources.",
+        "body": "Ask about one place or the whole city. Every answer comes with source chips, and when the sources don't cover your question, the Guide says so instead of guessing.",
+        "points": ["Ask about the city or a single place", "Answers in Vietnamese or English", "Source chips on every answer"],
+        "image": "/screens/guide.png",
+        "imageAlt": "The Guide with suggested questions about Đà Nẵng and Hội An",
+        "badge": "AI answers cite their sources"
+      },
+      {
+        "id": "today",
+        "tone": "coral",
+        "pill": "Today mode",
+        "title": "On the day,",
+        "titleAccent": "just the next stop.",
+        "body": "When your trip starts, Gonarra shows where you're headed next, when to be there, and opens directions in your maps app with one tap.",
+        "points": ["Next stop and start time", "One-tap directions", "Saved trips open offline"],
+        "image": "/screens/today.png",
+        "imageAlt": "Today mode showing the first stop, its start time and a Directions button",
+        "badge": "Starts at 08:35"
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Three steps. No spreadsheets.",
+    "steps": [
+      {
+        "title": "Tell us your trip",
+        "body": "Dates, pace, what you love, and anything you can't miss. Or type it the way you'd text a friend."
+      },
+      {
+        "title": "Review and edit",
+        "body": "Move, add, replace, lock or remove stops. Redo a single day and keep the rest."
+      },
+      {
+        "title": "Save and go",
+        "body": "Nothing is kept until you tap Save. Then it's in Trips, ready for the day itself."
+      }
+    ]
+  },
+  "ai": {
+    "eyebrow": "How Gonarra uses AI",
+    "title": "AI on a short leash.",
+    "subtitle": "Travel apps that make things up cost you real time on the road. Gonarra keeps AI to the jobs it's good at, so you can trust what you read.",
+    "rules": [
+      {
+        "icon": "pen",
+        "title": "People write the facts",
+        "body": "Place descriptions and facts come from cited sources: Wikivoyage, Wikipedia, Wikidata, OpenStreetMap and Gonarra's curated sheet. AI never writes them."
+      },
+      {
+        "icon": "sparkles",
+        "title": "AI only ranks and explains",
+        "body": "It picks from source-checked places only, and writes a short note on why each stop was chosen."
+      },
+      {
+        "icon": "cpu",
+        "title": "Code builds the schedule",
+        "body": "Times, distances and opening-hour checks come from code and a routing service, not from a language model."
+      },
+      {
+        "icon": "shield",
+        "title": "The Guide answers from evidence",
+        "body": "If the sources don't cover your question, the Guide tells you instead of guessing."
+      }
+    ],
+    "sourcesTitle": "Sources and credits",
+    "sourcesBody": "Every place card lists where its information came from, with licence and a source-checked date.",
+    "image": "/screens/pr-place2.png",
+    "imageAlt": "A place card's Sources and credits section listing Wikidata, OpenStreetMap and Wikipedia",
+    "link": "Read how sources work"
+  },
+  "bento": {
+    "eyebrow": "And the rest",
+    "title": "Everything else you'd want.",
+    "subtitle": "The small things that make a trip planner feel like a travel companion.",
+    "booking": {
+      "title": "Book with the sites you already use",
+      "body": "Open Agoda, Booking.com, Klook or 12Go with your dates already filled in. You book and pay on the partner's site. Gonarra doesn't sell anything.",
+      "partners": ["Agoda", "Booking.com", "Klook", "12Go"]
+    },
+    "save": {
+      "title": "Saved means saved",
+      "body": "Proposals stay drafts until you tap Save. Saved trips still open offline."
+    },
+    "small": [
+      { "icon": "lock", "title": "Edit and lock stops", "body": "Keep the stops you love while you change the rest." },
+      { "icon": "refresh", "title": "Regenerate one day", "body": "Redo Day 2 without touching Day 1." },
+      { "icon": "user", "title": "Explore as a guest", "body": "Browse the map and places without an account." },
+      { "icon": "languages", "title": "Truly bilingual", "body": "Vietnamese and English, written in full. Never machine-translated." }
+    ]
+  },
+  "personas": {
+    "eyebrow": "Who it's for",
+    "title": "Built for two kinds of travellers.",
+    "subtitle": "We designed Gonarra around two people we kept meeting in research.",
+    "items": [
+      {
+        "initial": "L",
+        "name": "Linh, 27",
+        "meta": "Weekend trip with a friend · Android",
+        "quote": "I want a plan that actually fits into two days, and an address I can show the driver.",
+        "helps": ["Realistic times and travel legs", "Vietnamese written by people", "Show-your-driver place cards"]
+      },
+      {
+        "initial": "T",
+        "name": "Tom, 34",
+        "meta": "First time in Vietnam · iPhone",
+        "quote": "I can't read Vietnamese addresses, and I don't trust an AI answer unless I can see where it came from.",
+        "helps": ["Full English, not machine-translated", "Sources on every answer", "One-tap directions in Apple Maps"]
+      }
+    ],
+    "note": "Research personas, not customer reviews."
+  },
+  "roadmap": {
+    "eyebrow": "Where Gonarra works",
+    "title": "Starting with Đà Nẵng. Doing it properly.",
+    "subtitle": "Đà Nẵng is the only city this release covers, including the Hội An area. We'd rather get one city right than cover ten badly.",
+    "cities": [
+      { "name": "Đà Nẵng & Hội An", "status": "In beta", "live": true },
+      { "name": "Huế", "status": "On the roadmap", "live": false },
+      { "name": "Hà Nội", "status": "On the roadmap", "live": false },
+      { "name": "TP. Hồ Chí Minh", "status": "On the roadmap", "live": false }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered.",
+    "subtitle": "Can't find what you're looking for? The docs go deeper.",
+    "docsLink": "Read the docs",
+    "items": [
+      {
+        "q": "Which cities does Gonarra cover?",
+        "a": "Đà Nẵng, including the Hội An area. Hà Nội, Thành phố Hồ Chí Minh and Huế are on the roadmap but not available yet."
+      },
+      {
+        "q": "How long can a trip be?",
+        "a": "One to three days, in one city."
+      },
+      {
+        "q": "Does AI write the place descriptions?",
+        "a": "No. Descriptions and facts are written by people from cited sources such as Wikivoyage, Wikipedia and Gonarra's own curated sheet. AI only ranks places and writes short notes and Guide answers from that evidence."
+      },
+      {
+        "q": "Are opening hours always correct?",
+        "a": "Not always. Hours come from cited sources and can change, especially around Tết. Gonarra marks hours that may be out of date, and says so when it has none. Check before you go."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No account is needed to browse the map and places. Sign in with email, Google or Apple to plan, save trips and ask the Guide."
+      },
+      {
+        "q": "Can I book hotels in Gonarra?",
+        "a": "Gonarra opens Agoda, Booking.com, Klook or 12Go with your dates filled in. You book and pay on the partner's site."
+      },
+      {
+        "q": "Can I use it offline?",
+        "a": "Partly. Saved trips still open. Search, planning, editing, saving and the Guide need a connection."
+      },
+      {
+        "q": "What does Gonarra send to AI services?",
+        "a": "Only your planning request, your Guide questions and the source-checked place text used as evidence. Your name, email, account ID and precise location are never sent."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready for Đà Nẵng?",
+    "subtitle": "Join the waitlist and be first to plan with Gonarra when it lands on the App Store and Google Play.",
+    "micro": ["iOS & Android", "Vietnamese & English", "Sources on every answer"],
+    "credit": "Photo: Dragon Bridge, Đà Nẵng · Shenzybaby · CC0 · Wikimedia Commons"
+  },
+  "footer": {
+    "tagline": "Explore · Plan · Experience",
+    "blurb": "A bilingual AI trip planner and local guide for Đà Nẵng and the Hội An area.",
+    "product": "Product",
+    "resources": "Resources",
+    "legal": "Legal",
+    "docs": "Documentation",
+    "quickstart": "Quickstart",
+    "sources": "Sources and trust",
+    "github": "GitHub",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "rights": "All rights reserved.",
+    "built": "Made in Đà Nẵng, with a lot of mì Quảng.",
+    "qrTitle": "Coming soon to your phone",
+    "qrBody": "iOS and Android. Join the waitlist to hear first.",
+    "fyp": "Gonarra is a final-year project. Features may change before launch."
+  },
+  "legal": {
+    "back": "Back to home",
+    "updated": "Last updated 12 December 2026",
+    "draft": "This page covers the website and waitlist only. The app's official Terms of Service and Privacy Policy will be published before launch.",
+    "privacy": {
+      "title": "Privacy",
+      "sections": [
+        {
+          "h": "What this website collects",
+          "p": "If you join the waitlist, we keep the email address you enter. We use it only to tell you when Gonarra launches. The site doesn't use advertising trackers."
+        },
+        {
+          "h": "How long we keep it",
+          "p": "Until Gonarra launches and we've sent the launch email, or until you ask us to remove it, whichever comes first."
+        },
+        {
+          "h": "In the app",
+          "p": "The app strips personal details before any request reaches an AI service. Your name, email, account ID and precise location are never sent. Unsaved proposals are deleted after 24 hours and Guide conversations after 30 days. You can delete your account and its data at any time."
+        },
+        {
+          "h": "Contact",
+          "p": "To remove your email from the waitlist, reply to any email from us or open an issue on our GitHub."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms",
+      "sections": [
+        {
+          "h": "About Gonarra",
+          "p": "Gonarra is a final-year project in active development. Features described on this site may change or be removed before launch."
+        },
+        {
+          "h": "Travel information",
+          "p": "Opening hours, closures and travel times come from cited sources and routing services, and can change. Always check important details before you go."
+        },
+        {
+          "h": "Bookings",
+          "p": "Gonarra doesn't sell travel. Bookings happen on partner sites such as Agoda, Booking.com, Klook and 12Go, under their own terms."
+        },
+        {
+          "h": "Content and licences",
+          "p": "Place descriptions and photos come from open sources such as Wikipedia, Wikivoyage, Wikidata, OpenStreetMap and Wikimedia Commons, and are shown with their attribution and licence."
+        }
+      ]
+    }
+  }
+}

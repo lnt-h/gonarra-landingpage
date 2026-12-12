@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "title": "Gonarra · Lên lịch trình AI và hướng dẫn viên địa phương cho Đà Nẵng",
+    "description": "Lên lịch trình Đà Nẵng – Hội An từ một đến ba ngày trên dòng thời gian và bản đồ, kiểm tra giờ mở cửa trước khi đi, và hỏi một hướng dẫn viên luôn ghi rõ nguồn. Có tiếng Việt và tiếng Anh.",
+    "ogAlt": "Gonarra: khám phá, lên kế hoạch và trải nghiệm Đà Nẵng"
+  },
+  "nav": {
+    "features": "Tính năng",
+    "how": "Cách hoạt động",
+    "trust": "Độ tin cậy",
+    "faq": "Hỏi đáp",
+    "cta": "Đăng ký sớm",
+    "menu": "Mở menu",
+    "close": "Đóng menu",
+    "home": "Trang chủ Gonarra",
+    "language": "Ngôn ngữ"
+  },
+  "hero": {
+    "pill": "Đà Nẵng & Hội An · Bản beta",
+    "titleA": "Bớt lo lên lịch.",
+    "titleB": "Đi Đà Nẵng trọn vẹn.",
+    "subtitle": "Kể cho Gonarra bạn thích gì, nhận ngay lịch trình từng ngày có giờ giấc, quãng di chuyển và bản đồ, được kiểm tra trước khi bạn lên đường. Mọi địa điểm, mọi câu trả lời đều ghi rõ nguồn.",
+    "promptLabel": "Mô tả chuyến đi",
+    "prompt": "2 ngày ở Đà Nẵng, mê ăn vặt và biển, đi thong thả",
+    "chipPlanning": "Đang lên lịch trình…",
+    "chipPlanningSub": "Chọn địa điểm đã kiểm chứng nguồn",
+    "chipHealth": "Sức khỏe lịch trình",
+    "chipHealthSub": "2 điểm nên kiểm tra",
+    "chipSource": "1 nguồn · OpenStreetMap",
+    "micro": ["Tiếng Việt & tiếng Anh", "Không cần tài khoản để khám phá", "iOS & Android"],
+    "shots": {
+      "left": "/screens/pr-day2.png",
+      "leftAlt": "Lịch trình hai ngày ở Đà Nẵng trên bản đồ với các điểm dừng được đánh số",
+      "center": "/screens/vi-home.png",
+      "centerAlt": "Màn hình trang chủ Gonarra với bản đồ và thẻ lên lịch trình",
+      "right": "/screens/vi-guide.png",
+      "rightAlt": "Màn hình Hỏi đáp du lịch với các câu hỏi gợi ý về Đà Nẵng"
+    }
+  },
+  "waitlist": {
+    "label": "Địa chỉ email",
+    "placeholder": "ban@email.com",
+    "button": "Đăng ký sớm",
+    "sending": "Đang gửi…",
+    "success": "Bạn đã có tên trong danh sách.",
+    "successSub": "Chúng tôi sẽ gửi đúng một email khi Gonarra có mặt trên App Store và Google Play.",
+    "invalid": "Vui lòng nhập email hợp lệ.",
+    "error": "Có lỗi xảy ra. Vui lòng thử lại sau ít phút.",
+    "note": "Chỉ một email khi ra mắt. Không spam.",
+    "comingSoon": "Sắp ra mắt",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "trust": {
+    "eyebrow": "Xây dựng trên các nguồn mở, có trích dẫn",
+    "sources": ["OpenStreetMap", "Wikipedia", "Wikivoyage", "Wikidata", "Wikimedia Commons"]
+  },
+  "features": {
+    "eyebrow": "Bạn có thể làm gì",
+    "title": "Một ứng dụng, từ ý tưởng đến ngày lên đường.",
+    "subtitle": "Khám phá, lên lịch, kiểm tra và đi, có hướng dẫn viên địa phương trong túi suốt hành trình.",
+    "items": [
+      {
+        "id": "planner",
+        "tone": "violet",
+        "pill": "Lên lịch trình bằng AI",
+        "title": "Lịch trình của bạn,",
+        "titleAccent": "chưa đầy một phút.",
+        "body": "Chọn ngày, nhịp độ và sở thích qua bốn bước ngắn, hoặc chỉ cần kể về chuyến đi bằng lời của bạn. Gonarra chỉ chọn trong các địa điểm đã kiểm chứng nguồn.",
+        "points": ["Nhịp Thong thả, Vừa phải hoặc Dày đặc", "Tối đa 10 địa điểm nhất định phải đến", "Từ một đến ba ngày"],
+        "image": "/screens/gen-1.png",
+        "imageAlt": "Gonarra đang lên lịch trình: hiểu yêu cầu, chọn địa điểm, đo thời gian di chuyển",
+        "badge": "Đang đo thời gian di chuyển"
+      },
+      {
+        "id": "proposal",
+        "tone": "teal",
+        "pill": "Dòng thời gian + bản đồ",
+        "title": "Lịch trình",
+        "titleAccent": "đi theo được thật.",
+        "body": "Xem từng ngày trên dòng thời gian và bản đồ, có quãng di chuyển thực tế giữa các điểm và một ghi chú ngắn vì sao mỗi nơi được chọn.",
+        "points": ["Ghim màu theo từng ngày trên bản đồ", "Thời gian và quãng đường cho mỗi chặng", "Lý do chọn cho từng địa điểm"],
+        "image": "/screens/pr-top.png",
+        "imageAlt": "Dòng thời gian lịch trình với giờ giấc, chặng di chuyển và ghi chú điểm dừng",
+        "badge": "≈ 17 phút · 6,9 km"
+      },
+      {
+        "id": "health",
+        "tone": "sun",
+        "pill": "Sức khỏe lịch trình",
+        "title": "Phát hiện trục trặc",
+        "titleAccent": "trước khi lên đường.",
+        "body": "Gonarra kiểm tra giờ mở cửa, ngày đóng cửa, các dịp lễ âm lịch như Tết và những chặng đi quá xa, rồi chỉ ra điểm nào nên xem lại. Việc kiểm tra do code đảm nhận, không phải AI.",
+        "points": ["Tốt, Cảnh báo hoặc Bị chặn, nhìn là biết", "Đi thẳng tới điểm dừng để sửa", "Tự kiểm tra lại sau mỗi thay đổi"],
+        "image": "/screens/pr-health2.png",
+        "imageAlt": "Sức khỏe lịch trình cho thấy giờ mở cửa có thể đã cũ và một lưu ý theo mùa",
+        "badge": "Giờ mở cửa có thể đã cũ"
+      },
+      {
+        "id": "guide",
+        "tone": "sky",
+        "pill": "Hỏi đáp du lịch",
+        "title": "Hướng dẫn viên địa phương",
+        "titleAccent": "luôn ghi rõ nguồn.",
+        "body": "Hỏi về một địa điểm hay cả thành phố. Mỗi câu trả lời đều kèm nguồn, và khi nguồn không đủ thông tin, Gonarra nói thẳng thay vì đoán mò.",
+        "points": ["Hỏi về thành phố hoặc một địa điểm", "Trả lời bằng tiếng Việt hoặc tiếng Anh", "Câu trả lời nào cũng kèm nguồn"],
+        "image": "/screens/vi-guide.png",
+        "imageAlt": "Màn hình Hỏi đáp du lịch với câu trả lời có trích nguồn",
+        "badge": "Câu trả lời AI luôn dẫn nguồn"
+      },
+      {
+        "id": "today",
+        "tone": "coral",
+        "pill": "Chế độ Hôm nay",
+        "title": "Ngày lên đường,",
+        "titleAccent": "chỉ cần biết điểm kế tiếp.",
+        "body": "Khi chuyến đi bắt đầu, Gonarra cho bạn biết điểm đến tiếp theo, mấy giờ nên có mặt, và mở chỉ đường trong ứng dụng bản đồ chỉ với một chạm.",
+        "points": ["Điểm kế tiếp và giờ bắt đầu", "Chỉ đường một chạm", "Chuyến đã lưu vẫn mở được khi offline"],
+        "image": "/screens/today.png",
+        "imageAlt": "Chế độ Hôm nay hiển thị điểm dừng đầu tiên, giờ bắt đầu và nút Chỉ đường",
+        "badge": "Bắt đầu lúc 08:35"
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Cách hoạt động",
+    "title": "Ba bước. Khỏi cần bảng tính.",
+    "steps": [
+      {
+        "title": "Kể về chuyến đi",
+        "body": "Ngày đi, nhịp độ, điều bạn thích và nơi không thể bỏ lỡ. Hoặc gõ như đang nhắn tin cho bạn bè."
+      },
+      {
+        "title": "Xem và chỉnh sửa",
+        "body": "Di chuyển, thêm, thay, khóa hoặc bỏ điểm dừng. Làm lại riêng một ngày, giữ nguyên các ngày còn lại."
+      },
+      {
+        "title": "Lưu và lên đường",
+        "body": "Chưa bấm Lưu thì chưa có gì được giữ lại. Lưu xong, chuyến đi nằm sẵn trong mục Chuyến đi."
+      }
+    ]
+  },
+  "ai": {
+    "eyebrow": "Gonarra dùng AI thế nào",
+    "title": "AI có giới hạn rõ ràng.",
+    "subtitle": "Ứng dụng du lịch mà bịa thông tin thì bạn sẽ mất thời gian thật ngoài đường. Gonarra chỉ để AI làm những việc nó giỏi, để bạn yên tâm với những gì mình đọc.",
+    "rules": [
+      {
+        "icon": "pen",
+        "title": "Con người viết thông tin",
+        "body": "Mô tả và dữ kiện về địa điểm lấy từ các nguồn có trích dẫn: Wikivoyage, Wikipedia, Wikidata, OpenStreetMap và bảng dữ liệu do Gonarra tuyển chọn. AI không bao giờ viết những phần này."
+      },
+      {
+        "icon": "sparkles",
+        "title": "AI chỉ xếp hạng và giải thích",
+        "body": "AI chỉ chọn trong các địa điểm đã kiểm chứng nguồn và viết ghi chú ngắn vì sao mỗi điểm được chọn."
+      },
+      {
+        "icon": "cpu",
+        "title": "Code xếp lịch",
+        "body": "Giờ giấc, quãng đường và kiểm tra giờ mở cửa đến từ code và dịch vụ chỉ đường, không phải từ mô hình ngôn ngữ."
+      },
+      {
+        "icon": "shield",
+        "title": "Trả lời dựa trên bằng chứng",
+        "body": "Nếu nguồn không có thông tin cho câu hỏi của bạn, Gonarra sẽ nói rõ thay vì đoán."
+      }
+    ],
+    "sourcesTitle": "Nguồn và ghi công",
+    "sourcesBody": "Mỗi thẻ địa điểm đều ghi rõ thông tin lấy từ đâu, kèm giấy phép và ngày kiểm chứng nguồn.",
+    "image": "/screens/pr-place2.png",
+    "imageAlt": "Phần Nguồn và ghi công của thẻ địa điểm liệt kê Wikidata, OpenStreetMap và Wikipedia",
+    "link": "Tìm hiểu cách Gonarra dùng nguồn"
+  },
+  "bento": {
+    "eyebrow": "Và còn nữa",
+    "title": "Mọi thứ khác bạn cần.",
+    "subtitle": "Những chi tiết nhỏ biến một công cụ lên lịch thành người bạn đồng hành.",
+    "booking": {
+      "title": "Đặt chỗ trên những trang bạn vẫn dùng",
+      "body": "Mở Agoda, Booking.com, Klook hoặc 12Go với ngày đi điền sẵn. Bạn đặt và thanh toán trên trang của đối tác. Gonarra không bán gì cả.",
+      "partners": ["Agoda", "Booking.com", "Klook", "12Go"]
+    },
+    "save": {
+      "title": "Đã lưu là lưu thật",
+      "body": "Lịch trình chỉ là bản nháp cho tới khi bạn bấm Lưu. Chuyến đã lưu vẫn mở được khi offline."
+    },
+    "small": [
+      { "icon": "lock", "title": "Sửa và khóa điểm dừng", "body": "Giữ lại những điểm bạn ưng, thay đổi phần còn lại." },
+      { "icon": "refresh", "title": "Làm lại một ngày", "body": "Làm lại Ngày 2 mà không đụng tới Ngày 1." },
+      { "icon": "user", "title": "Khám phá không cần đăng nhập", "body": "Xem bản đồ và địa điểm mà không cần tài khoản." },
+      { "icon": "languages", "title": "Song ngữ thật sự", "body": "Tiếng Việt và tiếng Anh được viết đầy đủ, không dịch máy." }
+    ]
+  },
+  "personas": {
+    "eyebrow": "Dành cho ai",
+    "title": "Thiết kế cho hai kiểu du khách.",
+    "subtitle": "Gonarra được xây dựng quanh hai kiểu người chúng tôi gặp lại nhiều lần khi nghiên cứu.",
+    "items": [
+      {
+        "initial": "L",
+        "name": "Linh, 27 tuổi",
+        "meta": "Đi cuối tuần cùng bạn · Android",
+        "quote": "Mình cần một lịch trình vừa khít hai ngày, và địa chỉ đưa cho tài xế là đi được ngay.",
+        "helps": ["Giờ giấc và chặng di chuyển sát thực tế", "Tiếng Việt do người viết", "Thẻ địa điểm để đưa tài xế xem"]
+      },
+      {
+        "initial": "T",
+        "name": "Tom, 34 tuổi",
+        "meta": "Lần đầu đến Việt Nam · iPhone",
+        "quote": "Tôi không đọc được địa chỉ tiếng Việt, và tôi không tin câu trả lời AI nếu không thấy nó lấy từ đâu.",
+        "helps": ["Tiếng Anh đầy đủ, không dịch máy", "Câu trả lời nào cũng có nguồn", "Chỉ đường một chạm bằng Apple Maps"]
+      }
+    ],
+    "note": "Đây là chân dung người dùng trong nghiên cứu, không phải đánh giá của khách hàng."
+  },
+  "roadmap": {
+    "eyebrow": "Gonarra có ở đâu",
+    "title": "Bắt đầu từ Đà Nẵng. Làm cho thật kỹ.",
+    "subtitle": "Phiên bản này chỉ phục vụ Đà Nẵng, bao gồm khu vực Hội An. Chúng tôi muốn làm thật tốt một thành phố hơn là làm qua loa mười thành phố.",
+    "cities": [
+      { "name": "Đà Nẵng & Hội An", "status": "Đang beta", "live": true },
+      { "name": "Huế", "status": "Trong lộ trình", "live": false },
+      { "name": "Hà Nội", "status": "Trong lộ trình", "live": false },
+      { "name": "TP. Hồ Chí Minh", "status": "Trong lộ trình", "live": false }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Hỏi đáp",
+    "title": "Những câu hỏi thường gặp.",
+    "subtitle": "Chưa thấy câu trả lời bạn cần? Tài liệu có giải thích chi tiết hơn.",
+    "docsLink": "Xem tài liệu",
+    "items": [
+      {
+        "q": "Gonarra hỗ trợ những thành phố nào?",
+        "a": "Đà Nẵng, bao gồm khu vực Hội An. Hà Nội, Thành phố Hồ Chí Minh và Huế nằm trong lộ trình nhưng hiện chưa có."
+      },
+      {
+        "q": "Một chuyến đi dài tối đa bao lâu?",
+        "a": "Từ một đến ba ngày, trong một thành phố."
+      },
+      {
+        "q": "AI có viết mô tả địa điểm không?",
+        "a": "Không. Mô tả và dữ kiện do con người viết dựa trên các nguồn có trích dẫn như Wikivoyage, Wikipedia và bảng dữ liệu do Gonarra tuyển chọn. AI chỉ xếp hạng địa điểm, viết ghi chú ngắn và trả lời câu hỏi dựa trên các bằng chứng đó."
+      },
+      {
+        "q": "Giờ mở cửa có luôn chính xác không?",
+        "a": "Không phải lúc nào cũng vậy. Giờ mở cửa lấy từ các nguồn có trích dẫn và có thể thay đổi, nhất là dịp Tết. Gonarra đánh dấu giờ có thể đã cũ và nói rõ khi không có dữ liệu. Hãy kiểm tra trước khi đi."
+      },
+      {
+        "q": "Tôi có cần tài khoản không?",
+        "a": "Bạn có thể xem bản đồ và địa điểm mà không cần tài khoản. Đăng nhập bằng email, Google hoặc Apple để lên lịch trình, lưu chuyến đi và hỏi đáp."
+      },
+      {
+        "q": "Tôi có đặt khách sạn trong Gonarra được không?",
+        "a": "Gonarra mở Agoda, Booking.com, Klook hoặc 12Go với ngày đi điền sẵn. Bạn đặt và thanh toán trên trang của đối tác."
+      },
+      {
+        "q": "Có dùng offline được không?",
+        "a": "Được một phần. Chuyến đã lưu vẫn mở được. Tìm kiếm, lên lịch, chỉnh sửa, lưu và hỏi đáp cần có kết nối mạng."
+      },
+      {
+        "q": "Gonarra gửi gì cho dịch vụ AI?",
+        "a": "Chỉ yêu cầu lên lịch, câu hỏi của bạn và nội dung địa điểm đã kiểm chứng dùng làm bằng chứng. Tên, email, mã tài khoản và vị trí chính xác của bạn không bao giờ được gửi đi."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Sẵn sàng đi Đà Nẵng chưa?",
+    "subtitle": "Đăng ký sớm để là người đầu tiên lên lịch trình cùng Gonarra khi ứng dụng có mặt trên App Store và Google Play.",
+    "micro": ["iOS & Android", "Tiếng Việt & tiếng Anh", "Câu trả lời nào cũng có nguồn"],
+    "credit": "Ảnh: Cầu Rồng, Đà Nẵng · Shenzybaby · CC0 · Wikimedia Commons"
+  },
+  "footer": {
+    "tagline": "Khám phá · Lên kế hoạch · Trải nghiệm",
+    "blurb": "Ứng dụng lên lịch trình bằng AI và hướng dẫn viên địa phương song ngữ cho Đà Nẵng và khu vực Hội An.",
+    "product": "Sản phẩm",
+    "resources": "Tài nguyên",
+    "legal": "Pháp lý",
+    "docs": "Tài liệu",
+    "quickstart": "Bắt đầu nhanh",
+    "sources": "Nguồn và độ tin cậy",
+    "github": "GitHub",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "rights": "Bảo lưu mọi quyền.",
+    "built": "Làm tại Đà Nẵng, với thật nhiều mì Quảng.",
+    "qrTitle": "Sắp có trên điện thoại của bạn",
+    "qrBody": "iOS và Android. Đăng ký sớm để biết tin đầu tiên.",
+    "fyp": "Gonarra là đồ án tốt nghiệp. Tính năng có thể thay đổi trước khi ra mắt."
+  },
+  "legal": {
+    "back": "Về trang chủ",
+    "updated": "Cập nhật lần cuối ngày 12 tháng 12 năm 2026",
+    "draft": "Trang này chỉ áp dụng cho website và danh sách đăng ký sớm. Điều khoản dịch vụ và Chính sách quyền riêng tư chính thức của ứng dụng sẽ được công bố trước khi ra mắt.",
+    "privacy": {
+      "title": "Quyền riêng tư",
+      "sections": [
+        {
+          "h": "Website này thu thập gì",
+          "p": "Nếu bạn đăng ký sớm, chúng tôi lưu địa chỉ email bạn nhập và chỉ dùng nó để báo khi Gonarra ra mắt. Website không dùng công cụ theo dõi quảng cáo."
+        },
+        {
+          "h": "Lưu trong bao lâu",
+          "p": "Cho đến khi Gonarra ra mắt và chúng tôi đã gửi email thông báo, hoặc cho đến khi bạn yêu cầu xóa, tùy điều nào đến trước."
+        },
+        {
+          "h": "Trong ứng dụng",
+          "p": "Ứng dụng loại bỏ thông tin cá nhân trước khi bất kỳ yêu cầu nào được gửi tới dịch vụ AI. Tên, email, mã tài khoản và vị trí chính xác của bạn không bao giờ được gửi đi. Lịch trình chưa lưu bị xóa sau 24 giờ và cuộc hội thoại hỏi đáp sau 30 ngày. Bạn có thể xóa tài khoản và dữ liệu bất cứ lúc nào."
+        },
+        {
+          "h": "Liên hệ",
+          "p": "Để xóa email khỏi danh sách đăng ký sớm, hãy trả lời bất kỳ email nào của chúng tôi hoặc mở một issue trên GitHub."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Điều khoản",
+      "sections": [
+        {
+          "h": "Về Gonarra",
+          "p": "Gonarra là đồ án tốt nghiệp đang được phát triển. Các tính năng mô tả trên website có thể thay đổi hoặc bị lược bỏ trước khi ra mắt."
+        },
+        {
+          "h": "Thông tin du lịch",
+          "p": "Giờ mở cửa, ngày đóng cửa và thời gian di chuyển lấy từ các nguồn có trích dẫn và dịch vụ chỉ đường, và có thể thay đổi. Hãy luôn kiểm tra các thông tin quan trọng trước khi đi."
+        },
+        {
+          "h": "Đặt chỗ",
+          "p": "Gonarra không bán dịch vụ du lịch. Việc đặt chỗ diễn ra trên trang của đối tác như Agoda, Booking.com, Klook và 12Go, theo điều khoản riêng của họ."
+        },
+        {
+          "h": "Nội dung và giấy phép",
+          "p": "Mô tả và hình ảnh địa điểm lấy từ các nguồn mở như Wikipedia, Wikivoyage, Wikidata, OpenStreetMap và Wikimedia Commons, và được hiển thị kèm ghi công và giấy phép."
+        }
+      ]
+    }
+  }
+}

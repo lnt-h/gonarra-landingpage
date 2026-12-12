@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gonarra landing page
 
-## Getting Started
+Marketing site for **Gonarra**, the bilingual (Vietnamese/English) AI trip planner and local guide for Đà Nẵng and Hội An.
 
-First, run the development server:
+Built with Next.js 16 (App Router, Cache Components), Tailwind CSS v4, `motion` and `lucide-react`.
+
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # optional
+npm run dev                  # http://localhost:3000 → redirects to /vi or /en
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Path | What |
+| --- | --- |
+| `app/[lang]/` | Root layout, landing page, `privacy`, `terms`; `dictionaries.ts` loads copy per locale via `next/root-params` |
+| `dictionaries/{vi,en}.json` | All page copy. Vietnamese is written in full, not translated word for word |
+| `components/sections/` | One file per landing section (Hero, Features, AiRules, Bento, Faq, …) |
+| `components/` | Shared UI: `Navbar`, `LocaleSwitch`, `WaitlistForm`, `PhoneMockup`, `Reveal` |
+| `proxy.ts` | Redirects `/` to `/vi` or `/en` from cookie / `Accept-Language` |
+| `public/screens/` | App screenshots from `fyp_dana/.handoff/ui-audit-shots` (dev-tools overlay removed) |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Content rules
 
-## Learn More
+Copy follows `gonarra-docs/AGENTS.md`: never claim AI writes descriptions, hours, prices or distances; only Đà Nẵng/Hội An is available; no fake ratings or download counts.
 
-To learn more about Next.js, take a look at the following resources:
+## Waitlist
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Set `NEXT_PUBLIC_WAITLIST_ENDPOINT` to any endpoint accepting `POST` JSON `{ email, locale, source }` (e.g. Formspree). Without it the form only simulates success.
